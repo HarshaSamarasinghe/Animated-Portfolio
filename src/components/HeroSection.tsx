@@ -4,34 +4,35 @@ interface ServiceItem {
 }
 
 const SERVICES: ServiceItem[] = [
-  { number: '#01', label: 'Brand Strategy' },
-  { number: '#02', label: 'Brand Identity Design' },
-  { number: '#03', label: 'Packaging Design' },
-  { number: '#04', label: 'Creative Direction' },
+  { number: '#01', label: 'Web Development' },
+  { number: '#02', label: 'Frontend Development' },
+  { number: '#03', label: 'Backend Development' },
+  { number: '#04', label: 'Full-Stack Development' },
+  { number: '#05', label: 'Database Design & Management' },
+  { number: '#06', label: 'API Development & Integration' },
+  { number: '#07', label: 'UI/UX Implementation' },
+  { number: '#08', label: 'System Development & Maintenance' },
 ];
-
 export function HeroSection() {
   return (
     <section id="home" className="hero-section">
       <div className="container hero-inner">
         <div className="hero-main">
           <div className="hero-left">
-            <p className="hero-eyebrow">Hey, I&apos;m a</p>
+            <p className="hero-eyebrow">Hey, I&apos;m</p>
             <h1 className="hero-title">
               Harsha
               <br />
-              Samarasinghe
+              <span className="hero-title__accent">Samarasinghe</span>
             </h1>
           </div>
 
           <div className="hero-right">
             <h2 className="hero-subhead">
-              Great design should
-              <br />
-              feel invisible.
+              Software Engineer
             </h2>
             <p className="hero-copy">
-              From logo to language, I build brands that connect and convert.
+              passionate about building innovative, user-friendly solutions through modern technologies and creative problem-solving.
             </p>
           </div>
         </div>

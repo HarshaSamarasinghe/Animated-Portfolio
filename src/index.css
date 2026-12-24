@@ -104,6 +104,9 @@ ol {
 }
 
 .nav-inner {
+  width: 100%;
+  padding-left: 0;
+  padding-right: clamp(20px, 5vw, 64px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -111,11 +114,13 @@ ol {
 }
 
 .nav-brand {
+  margin-left: 20px;
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: -0.025em;
   color: var(--text-primary);
   text-shadow: var(--text-shadow);
+  white-space: nowrap;
 }
 
 .nav-actions {
@@ -209,7 +214,7 @@ ol {
    Section 1: Hero
    ========================================================= */
 .hero-section {
-  min-height: 115vh;
+  min-height: 105vh;
   background: transparent;
   display: flex;
   flex-direction: column;
@@ -252,6 +257,10 @@ ol {
   letter-spacing: -0.04em;
   color: var(--text-primary);
   text-shadow: var(--text-shadow);
+}
+
+.hero-title__accent {
+  color: var(--accent);
 }
 
 .hero-right {
@@ -356,6 +365,324 @@ ol {
 
 .brand-item--muted {
   opacity: 0.72;
+}
+
+/* =========================================================
+   Section 2.5: Education
+   ========================================================= */
+.education-section {
+  background: transparent;
+  padding-top: clamp(88px, 12vh, 144px);
+  padding-bottom: clamp(88px, 12vh, 144px);
+  border-bottom: 1px solid var(--hairline);
+  scroll-margin-top: 72px;
+}
+
+.education-inner {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(44px, 6.5vh, 72px);
+}
+
+.education-header {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.education-eyebrow {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-shadow: var(--text-shadow);
+}
+
+.education-title {
+  font-size: clamp(2.2rem, 4.6vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  color: var(--text-primary);
+  text-shadow: var(--text-shadow);
+}
+
+.education-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vw, 30px);
+}
+
+.education-timeline::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  bottom: 26px;
+  left: 11px;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.16) 55%,
+    rgba(255, 85, 26, 0.7)
+  );
+}
+
+.education-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: clamp(16px, 2.8vw, 32px);
+  align-items: start;
+}
+
+.education-marker {
+  display: flex;
+  justify-content: center;
+  padding-top: 26px;
+}
+
+.education-dot {
+  position: relative;
+  z-index: 1;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #141418;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  transition:
+    border-color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.education-dot--current {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow:
+    0 0 0 5px rgba(255, 85, 26, 0.2),
+    0 0 18px rgba(255, 85, 26, 0.6);
+}
+
+.education-item:hover .education-dot {
+  border-color: var(--accent);
+  transform: scale(1.18);
+}
+
+.education-card {
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: clamp(22px, 3vw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 85, 26, 0.55);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.education-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.education-period {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.education-period--current {
+  color: #ffffff;
+  background: rgba(255, 85, 26, 0.18);
+  border-color: rgba(255, 85, 26, 0.55);
+}
+
+.education-index {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.03em;
+}
+
+.education-card__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.education-card__content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.education-logo-wrap {
+  flex-shrink: 0;
+  width: clamp(104px, 12vw, 140px);
+  height: clamp(104px, 12vw, 140px);
+  padding: 10px;
+  border-radius: 20px;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 255, 255, 0.16),
+    rgba(255, 255, 255, 0.06)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.education-card:hover .education-logo-wrap {
+  border-color: rgba(255, 85, 26, 0.45);
+  transform: scale(1.04);
+}
+
+.education-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+.education-card__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.education-qualification {
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  text-shadow: var(--text-shadow);
+}
+
+.education-institution {
+  font-size: clamp(0.92rem, 1.25vw, 1.02rem);
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  text-shadow: var(--text-shadow);
+}
+
+.education-description {
+  font-size: 0.94rem;
+  font-weight: 400;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 78ch;
+  text-shadow: var(--text-shadow);
+}
+
+.education-subjects {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.education-subjects__label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.education-subjects__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.education-subject-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px 7px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.86rem;
+}
+
+.education-subject-chip__name {
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.education-subject-chip__grade {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding-inline: 6px;
+  border-radius: 999px;
+  background: rgba(255, 85, 26, 0.2);
+  border: 1px solid rgba(255, 85, 26, 0.45);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.education-card__footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.education-highlight {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 15px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgba(255, 85, 26, 0.16);
+  border: 1px solid rgba(255, 85, 26, 0.48);
+  text-shadow: var(--text-shadow);
+}
+
+.education-note {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-shadow: var(--text-shadow);
 }
 
 /* =========================================================
@@ -670,6 +997,31 @@ ol {
 @media (max-width: 640px) {
   .nav-links {
     display: none;
+  }
+
+  .education-timeline::before {
+    display: none;
+  }
+
+  .education-item {
+    grid-template-columns: 1fr;
+  }
+
+  .education-marker {
+    display: none;
+  }
+
+  .education-card__body {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .education-logo-wrap {
+    width: 96px;
+    height: 96px;
+    padding: 8px;
+    align-self: flex-start;
   }
 
   .projects-grid {

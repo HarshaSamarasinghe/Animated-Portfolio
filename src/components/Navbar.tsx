@@ -19,7 +19,7 @@ export function Navbar() {
     <header
       className={scrolled ? 'site-header site-header--scrolled' : 'site-header'}
     >
-      <div className="container nav-inner">
+      <div className="nav-inner">
         <a href="#home" className="nav-brand">
           Harsha Samarasinghe
         </a>
