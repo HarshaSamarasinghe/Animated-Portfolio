@@ -1,6 +1,10 @@
 import flmsImage from '../images/FLMS.png';
 import sportZagaImage from '../images/SportZaga.png';
 import scholaHubImage from '../images/ScholaHub.png';
+import savendraGardenImage from '../images/SavendraGarden.png';
+import bioGridImage from '../images/BioGrid.png';
+import artisanImage from '../images/ARTISAN.png';
+
 
 export type BackdropMotif =
   | 'grid'
@@ -79,21 +83,39 @@ export const PROJECTS: ProjectItem[] = [
     motif: 'nodes',
   },
   {
-    id: 'skillup',
-    index: '04',
-    category: 'React Native · AI Career Mobile App',
-    titleLines: ['SKILLUP', 'AI CAREER APP'],
-    shortTitle: 'SkillUp',
-    description:
-      'Cross-platform mobile app combining Gemini AI CV analysis, skill sharing, interactive Maps-based job discovery, Google sign-in, and QR-verified digital certificates.',
-    tech: ['React Native', 'Convex', 'Clerk Auth', 'Gemini API'],
-    repoUrl: 'https://github.com/HarshaSamarasinghe',
-    ctaLabel: 'Explore Project',
-    backdrop:
-      'radial-gradient(circle at 74% 28%, rgba(139, 92, 246, 0.36), transparent 50%), radial-gradient(circle at 20% 80%, rgba(255, 85, 26, 0.22), transparent 50%), linear-gradient(135deg, #0b0816 0%, #1c1238 52%, #08070f 100%)',
-    accentGlow: 'rgba(139, 92, 246, 0.42)',
-    motif: 'constellation',
-  },
+  id: 'biogrid',
+  index: '04',
+  category: 'Healthcare Technology · Medical Management System',
+  titleLines: ['BIOGRID', 'HEALTHCARE'],
+  shortTitle: 'BioGrid',
+  description:
+    'A comprehensive healthcare management platform designed to streamline medicine management and doctor appointment scheduling, built with a scalable microservices architecture and containerized deployment.',
+  tech: ['Next.js', 'Node.js', 'MongoDB', 'Microservices', 'Docker', 'Kubernetes'],
+  repoUrl: 'https://github.com/HarshaSamarasinghe',
+  ctaLabel: 'Explore Project',
+  image: bioGridImage,
+  backdrop:
+    'radial-gradient(circle at 74% 28%, rgba(20, 184, 166, 0.36), transparent 50%), radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.22), transparent 50%), linear-gradient(135deg, #071413 0%, #102d32 52%, #080b12 100%)',
+  accentGlow: 'rgba(20, 184, 166, 0.42)',
+  motif: 'constellation',
+},
+  // {
+  //   id: 'skillup',
+  //   index: '04',
+  //   category: 'React Native · AI Career Mobile App',
+  //   titleLines: ['SKILLUP', 'AI CAREER APP'],
+  //   shortTitle: 'SkillUp',
+  //   description:
+  //     'Cross-platform mobile app combining Gemini AI CV analysis, skill sharing, interactive Maps-based job discovery, Google sign-in, and QR-verified digital certificates.',
+  //   tech: ['React Native', 'Convex', 'Clerk Auth', 'Gemini API'],
+  //   repoUrl: 'https://github.com/HarshaSamarasinghe',
+  //   ctaLabel: 'Explore Project',
+  //   image: bioGridImage,
+  //   backdrop:
+  //     'radial-gradient(circle at 74% 28%, rgba(139, 92, 246, 0.36), transparent 50%), radial-gradient(circle at 20% 80%, rgba(255, 85, 26, 0.22), transparent 50%), linear-gradient(135deg, #0b0816 0%, #1c1238 52%, #08070f 100%)',
+  //   accentGlow: 'rgba(139, 92, 246, 0.42)',
+  //   motif: 'constellation',
+  // },
   {
     id: 'artisan',
     index: '05',
@@ -105,25 +127,27 @@ export const PROJECTS: ProjectItem[] = [
     tech: ['TypeScript', 'MongoDB', 'Node.js', 'Stripe', 'Socket.io'],
     repoUrl: 'https://github.com/HarshaSamarasinghe',
     ctaLabel: 'Explore Project',
+    image: artisanImage,
     backdrop:
       'radial-gradient(circle at 72% 24%, rgba(245, 158, 11, 0.32), transparent 50%), radial-gradient(circle at 18% 82%, rgba(255, 85, 26, 0.24), transparent 50%), linear-gradient(135deg, #110c07 0%, #2b1a0c 52%, #0b0907 100%)',
     accentGlow: 'rgba(245, 158, 11, 0.38)',
     motif: 'rings',
   },
   {
-    id: 'animated-portfolio',
-    index: '06',
-    category: 'Creative Engineering · Interactive Web',
-    titleLines: ['ANIMATED', 'PORTFOLIO'],
-    shortTitle: 'Animated Portfolio',
-    description:
-      'High-framerate canvas scroll-sequence portfolio built with React, TypeScript, and hardware-accelerated glassmorphic motion choreography.',
-    tech: ['React 19', 'TypeScript', 'HTML Canvas', 'Vite'],
-    repoUrl: 'https://github.com/HarshaSamarasinghe',
-    ctaLabel: 'Explore Project',
-    backdrop:
-      'radial-gradient(circle at 74% 30%, rgba(255, 85, 26, 0.4), transparent 48%), radial-gradient(circle at 24% 76%, rgba(220, 38, 38, 0.2), transparent 50%), linear-gradient(135deg, #09090d 0%, #240f0a 54%, #08080b 100%)',
-    accentGlow: 'rgba(255, 85, 26, 0.45)',
-    motif: 'orbital',
-  },
+  id: 'savendra_garden',
+  index: '06',
+  category: 'Web Development · Hotel Management',
+  titleLines: ['SAVENDRA', 'GARDEN'],
+  shortTitle: 'Savendra Garden',
+  description:
+    'A modern hotel reservation and management system designed to simplify room bookings, manage reservations, and provide guests with a seamless hotel booking experience.',
+  tech: ['React', 'Node.js', 'Express.js', 'MySQL', 'REST API'],
+  repoUrl: 'https://github.com/HarshaSamarasinghe',
+  ctaLabel: 'Explore Project',
+  image: savendraGardenImage,
+  backdrop:
+    'radial-gradient(circle at 74% 30%, rgba(34, 197, 94, 0.35), transparent 48%), radial-gradient(circle at 24% 76%, rgba(16, 185, 129, 0.2), transparent 50%), linear-gradient(135deg, #080d0b 0%, #10271b 54%, #080b09 100%)',
+  accentGlow: 'rgba(34, 197, 94, 0.45)',
+  motif: 'orbital',
+},
 ];

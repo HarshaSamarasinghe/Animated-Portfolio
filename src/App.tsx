@@ -4,6 +4,7 @@ import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { TrustedBrandsSection } from './components/TrustedBrandsSection';
 import { EducationSection } from './components/EducationSection';
+import { WorkExperienceSection } from './components/WorkExperienceSection';
 import { ProjectsGridSection } from './components/ProjectsGridSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { ProgrammingLanguagesSection } from './components/ProgrammingLanguagesSection';
@@ -219,6 +220,7 @@ export function App() {
           <main className={homeMainClass}>
             <HeroSection />
             <EducationSection />
+            <WorkExperienceSection />
             <ProjectsGridSection onOpenProjects={openProjectsPage} />
             <ProgrammingLanguagesSection />
             <TrustedBrandsSection />

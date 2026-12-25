@@ -1,5 +1,20 @@
 import { PROJECTS } from '../data/projects';
 import { ProjectBackdrop } from './ProjectBackdrop';
+import flmsDemoImage from '../images/FLMS_demo.png';
+import sportZagaDemoImage from '../images/SportZaga_demo.png';
+import scholaHubDemoImage from '../images/ScholaHub_demo.png';
+import artisanDemoImage from '../images/ARTISAN_demo.png';
+import bioGridDemoImage from '../images/BioGrid_demo.png';
+import savendraGardenDemoImage from '../images/SavendraGarden_demo.png';
+
+const GRID_DEMO_IMAGES: Record<string, string> = {
+  flms: flmsDemoImage,
+  sportszaga: sportZagaDemoImage,
+  scholahub: scholaHubDemoImage,
+  artisan: artisanDemoImage,
+  biogrid: bioGridDemoImage,
+  savendra_garden: savendraGardenDemoImage,
+};
 
 interface ProjectsGridSectionProps {
   onOpenProjects: (initialIndex?: number) => void;
@@ -39,7 +54,10 @@ export function ProjectsGridSection({
                 aria-label={`Open ${project.shortTitle} in full-screen showcase`}
               >
                 <div className="pg-card__media">
-                  <ProjectBackdrop project={project} compact />
+                  <ProjectBackdrop
+                    project={{ ...project, image: GRID_DEMO_IMAGES[project.id] }}
+                    compact
+                  />
                   <span className="pg-card__index">#{project.index}</span>
                 </div>
 
